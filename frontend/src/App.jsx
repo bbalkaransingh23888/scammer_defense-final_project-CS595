@@ -1,5 +1,8 @@
 import { useMemo, useState } from "react";
 import { analyzeMessage } from "./api";
+// Post-MVP Phase 1 additions
+import PhaseOneResults from "./PhaseOneResults";
+import "./phase-one.css";
 
 const EXAMPLES = [
   {
@@ -137,7 +140,8 @@ export default function App() {
                   <strong>{percent(result.legitimate_probability)}</strong>
                 </div>
               </div>
-
+              {/* Post-MVP Phase 1 results */}
+              <PhaseOneResults result={result} />
               <p className="model-note">
                 Model: <code>{result.model}</code>
               </p>
