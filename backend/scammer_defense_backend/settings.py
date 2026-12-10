@@ -86,15 +86,34 @@ REST_FRAMEWORK = {
 }
 
 CORS_ALLOWED_ORIGINS = [
-    origin.strip()
-    for origin in os.getenv(
-        "CORS_ALLOWED_ORIGINS",
-        "http://localhost:5173,http://127.0.0.1:5173",
-    ).split(",")
-    if origin.strip()
+    "https://scammer-defense.netlify.app",
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
 ]
+
+CORS_ALLOW_ALL_ORIGINS = False
 
 SCAMMER_DEFENSE_MODEL_PATH = os.getenv(
     "SCAMMER_DEFENSE_MODEL_PATH",
     str(BASE_DIR / "ml" / "artifacts" / "scammer_defense_pipeline.joblib"),
+)
+
+
+# Temporary production CORS debugging
+print(
+    "CORS environment variable:",
+    repr(os.getenv("CORS_ALLOWED_ORIGINS")),
+    flush=True
+)
+
+print(
+    "Effective CORS_ALLOWED_ORIGINS:",
+    CORS_ALLOWED_ORIGINS,
+    flush=True
+)
+
+print(
+    "Active settings file:",
+    __file__,
+    flush=True
 )
