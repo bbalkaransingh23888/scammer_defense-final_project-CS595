@@ -1,0 +1,17 @@
+message,label
+"Your account has been suspended. Verify your password immediately at the link below.",scam
+"Congratulations! You won a $5,000 prize. Pay a small processing fee to claim it.",scam
+"I am the CEO. Buy gift cards today and send me the codes as soon as possible.",scam
+"Urgent: Your package cannot be delivered. Confirm your card details now.",scam
+"You have been selected for a remote job. Send your bank login so payroll can be configured.",scam
+"Security alert: sign in through this link within 30 minutes or your account will be closed.",scam
+"Your invoice is overdue. Open the attached file and enter your banking details to avoid penalties.",scam
+"We noticed suspicious activity. Reply with your one-time verification code to secure your account.",scam
+"Hi, are we still meeting for lunch at 1 PM tomorrow?",legitimate
+"Your order has shipped and is expected to arrive Friday. No action is required.",legitimate
+"Please review the attached meeting agenda before our 10 AM call.",legitimate
+"Your monthly statement is now available in the official banking app.",legitimate
+"Thanks for your application. We would like to schedule a video interview next Tuesday.",legitimate
+"Reminder: your dentist appointment is tomorrow at 3:30 PM.",legitimate
+"The class assignment has been posted. It is due next Monday at 11:59 PM.",legitimate
+"Your password was changed successfully. If this was not you, contact support from the official website.",legitimate

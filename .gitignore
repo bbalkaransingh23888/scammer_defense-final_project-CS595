@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+.env
+/backend/.env.example
+/backend/.venv
+
+# ML artifacts
+backend/ml/artifacts/*.joblib
+backend/ml/artifacts/*.json
+!backend/ml/artifacts/.gitkeep
+
+# Machine learning training datasets
+backend/ml/data/*.csv
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.example
+
+# macOS
+.DS_Store
