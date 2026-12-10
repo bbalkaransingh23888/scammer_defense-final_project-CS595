@@ -15,6 +15,7 @@ backend/ml/artifacts/*.json
 
 # Machine learning training datasets
 backend/ml/data/*.csv
+backend/ml/data/*.xlsx
 
 # React
 frontend/node_modules/
@@ -24,3 +25,11 @@ frontend/.env.example
 
 # macOS
 .DS_Store
+
+# Allow selected trained artifacts for deployment
+!backend/ml/artifacts/scammer_defense_pipeline.joblib
+!backend/ml/artifacts/scam_type_pipeline.joblib
+
+# Allow evaluation results
+!backend/ml/artifacts/baseline_metrics.json
+!backend/ml/artifacts/scam_type_metrics.json

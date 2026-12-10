@@ -1,0 +1,18 @@
+# Add after BASE_DIR and existing settings (do not rename your Django package).
+# Existing SCAMGUARD_MODEL_PATH or SCAMMER_DEFENSE_MODEL_PATH must point to the binary artifact.
+SCAMMER_DEFENSE_MODEL_PATH = os.getenv(
+    "SCAMMER_DEFENSE_MODEL_PATH",
+    str(BASE_DIR / "ml" / "artifacts" / "scammer_defense_pipeline.joblib"),
+)
+SCAM_TYPE_MODEL_PATH = os.getenv(
+    "SCAM_TYPE_MODEL_PATH",
+    str(BASE_DIR / "ml" / "artifacts" / "scam_type_pipeline.joblib"),
+)
+SCAM_TYPE_MIN_CONFIDENCE = float(os.getenv("SCAM_TYPE_MIN_CONFIDENCE", "0.55"))
+# Fail closed if production secret missing. Existing DJANGO_DEBUG/ALLOWED_HOSTS/CORS settings are retained.
+if not DEBUG:
+    SECRET_KEY = os.environ["DJANGO_SECRET_KEY"]
+    SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+# Platform TLS terminates at the proxy. Do not set wildcard CORS or hosts.

@@ -1,0 +1,6 @@
+.phase-one-results { margin-top: 1rem; overflow-wrap: anywhere; }
+.phase-one-results section { padding: .85rem 0; border-top: 1px solid #cbd5e1; }
+.phase-one-results h3 { font-size: 1rem; margin: 0 0 .45rem; }
+.phase-one-results h4 { font-size: .9rem; margin: .65rem 0 .3rem; }
+.phase-one-results p, .phase-one-results li { font-size: .88rem; line-height: 1.5; }
+.phase-one-results ul { padding-left: 1.2rem; margin: .35rem 0; }
